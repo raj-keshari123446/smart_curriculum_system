@@ -1,1 +1,1 @@
-# smart_curriculum_system
+admin login password- admin123
